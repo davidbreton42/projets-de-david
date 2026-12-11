@@ -1,0 +1,17 @@
+name: Rename to index
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename file
+        run: |
+          git mv projets-de-david.html index.html
+          git config user.name "davidbreton42"
+          git config user.email "davidbreton42@proton.me"
+          git commit -m "Rename projets-de-david.html to index.html"
+          git push
