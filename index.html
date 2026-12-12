@@ -187,6 +187,14 @@
   .btn.copy{ background:transparent; color:var(--ink); font:inherit }
   .copy-status{ font-size:17px; font-weight:700; color:var(--accent); min-height:1.4em }
 
+  /* Commande sur mesure */
+  .commande-box{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px; display:flex; flex-direction:column; align-items:flex-start; gap:18px;
+  }
+  .commande-box .note{ margin-top:0; width:100%; font-size:19px }
+  .commande-box .note p{ margin:0 }
+
   /* Suite */
   .suite{ display:grid; grid-template-columns:1fr 1fr; gap:22px }
   @media (max-width:700px){ .suite{ grid-template-columns:1fr } }
@@ -649,6 +657,20 @@
             <figcaption>L'image de mon annonce Facebook — cliquez dessus pour l'ouvrir.</figcaption>
           </figure>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Commander un meuble sur mesure ===== -->
+  <section id="commander">
+    <div class="wrap">
+      <h2>Commander un meuble sur mesure</h2>
+      <p class="section-intro">Tu as vu une idée qui te plaît, ou tu as ton propre projet en tuyaux de PVC ? Écris-moi ce que tu veux, avec les grandeurs si tu les as. Je te réponds avec un prix et un délai. Chaque meuble est fait sur mesure, à Salaberry-de-Valleyfield.</p>
+      <div class="commande-box">
+        <div class="note">
+          <p>Présentement, je suis blessé. Je suis en rétablissement pour une période d'environ 2 mois. Je peux toujours discuter des prix avec vous : envoyez-moi vos mesures et je peux vous faire une soumission. La fabrication commencera quand je serai rétabli.</p>
+        </div>
+        <a class="btn accent" href="mailto:davidbreton42@proton.me?subject=Demande%20de%20prix%20%E2%80%94%20meuble%20en%20PVC%20sur%20mesure">Demander un prix</a>
       </div>
     </div>
   </section>
